@@ -1,0 +1,22 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Загрузки
+public/uploads/
+
+# Системные файлы Windows / macOS / Linux
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE / редакторы
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace

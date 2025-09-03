@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Добавить задачу</title>
+</head>
+<body>
+<h1>Добавить новую задачу</h1>
+<form method="post" action="/add" enctype="multipart/form-data">
+    <div>
+        <label>Название:</label>
+        <input type="text" name="title" required>
+    </div>
+    <div>
+        <label>Статус:</label>
+        <select name="status">
+            <option value="todo">В работе</option>
+            <option value="done">Выполнено</option>
+        </select>
+    </div>
+    <div>
+        <label>Ожидаемая дата завершения:</label>
+        <input type="date" name="dueDate">
+    </div>
+    <div>
+        <label>Прикрепить файл:</label>
+        <input type="file" name="file">
+    </div>
+    <button type="submit">Добавить</button>
+</form>
+<a href="/">Назад</a>
+</body>
+</html>

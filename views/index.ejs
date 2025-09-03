@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task Manager</title>
+</head>
+<body>
+<h1>Список задач</h1>
+
+<div>
+    <a href="/add">Добавить задачу</a>
+</div>
+
+<form method="get" action="/">
+    <label>Фильтр по статусу:</label>
+    <select name="status" onchange="this.form.submit()">
+        <option value="all" <%= filter === 'all' ? 'selected' : '' %>>Все</option>
+        <option value="todo" <%= filter === 'todo' ? 'selected' : '' %>>В работе</option>
+        <option value="done" <%= filter === 'done' ? 'selected' : '' %>>Выполнено</option>
+    </select>
+</form>
+
+<ul>
+    <% tasks.forEach(task => { %>
+        <li>
+            <strong><%= task.title %></strong> - <%= task.status %> - <%= task.dueDate %>
+            <% if(task.file){ %>
+                <a href="<%= task.file %>" target="_blank">[Файл]</a>
+            <% } %>
+        </li>
+    <% }) %>
+</ul>
+</body>
+</html>
